@@ -6,11 +6,11 @@ Based in Riyadh and open to entry-level roles in AI or software engineering.
 
 ## Projects
 
-- **[Smart Attendance & Classroom Duration Monitoring](https://github.com/Abdulazizg1/graduationProject)** (graduation project): real-time face recognition at lecture-hall doors that logs entry and exit and classifies attendance as Full, Partial, or Absent.
+- **[Smart Attendance & Classroom Duration Monitoring](https://github.com/azz-g1/graduationProject)** (graduation project): real-time face recognition at lecture-hall doors that logs entry and exit and classifies attendance as Full, Partial, or Absent.
   PyTorch · OpenCV · FastAPI · PostgreSQL + pgvector · Docker
 - **SmartMarkt**: multi-tenant retail platform for the Saudi market with ZATCA Phase 1 e-invoice QR codes and role-based access.
   TypeScript · Node.js · React · PostgreSQL · Docker · Playwright
-- **[QuotaPer](https://github.com/Abdulazizg1/QuotaPer)**: native macOS menu bar app that shows remaining AI usage quotas for Claude, ChatGPT (Codex), and Antigravity. v1.0.0 released.
+- **[QuotaPer](https://github.com/azz-g1/QuotaPer)**: native macOS menu bar app that shows remaining AI usage quotas for Claude, ChatGPT (Codex), and Antigravity. v1.0.0 released.
   Swift · AppKit
 
 ## Skills
@@ -29,4 +29,4 @@ Based in Riyadh and open to entry-level roles in AI or software engineering.
 
 ## Contact
 
-LinkedIn: [linkedin.com/in/ams-alghamdi](https://www.linkedin.com/in/ams-alghamdi)
+LinkedIn: [linkedin.com/in/azz-g1](https://www.linkedin.com/in/azz-g1)
